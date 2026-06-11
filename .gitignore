@@ -1,0 +1,38 @@
+# ── Dados dos livros (DMCA) e índice vetorial ─────────────────────────────────
+data/raw/
+data/enriched/
+db/
+
+# Os capítulos splitados não contêm texto original mas são derivados dos livros;
+# manter fora por precaução. Remova esta linha se quiser versionar os JSONs.
+data/chapters/
+
+# ── Ambiente virtual Python ───────────────────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Resultados de avaliação (gerados, não versionados por padrão) ─────────────
+src/eval/resultados.json
+data/enriched/livro1_calibracao*.json
+
+# Progresso
+PROGRESS.md
